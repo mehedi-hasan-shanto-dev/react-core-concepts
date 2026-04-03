@@ -1,8 +1,31 @@
+import { Suspense } from "react";
 import "./App.css";
 import Batsman from "./Components/Batsman/Batsman";
 import Counter from "./Components/Counter/Counter";
+import Users from "./Components/Users/Users";
+import Friends from "./Components/Friends/Friends";
+import Pst from "./Components/Pst/Pst";
+import Players from "./Components/PLayers/Players";
 
+// const fetchUsers = fetch("https://jsonplaceholder.typicode.com/users").then(
+//   (res) => res.json(),
+// );
+
+// const fetchFrinds = async () => {
+//   const res = await fetch("https://jsonplaceholder.typicode.com/users");
+//   return res.json();
+// };
+
+// const fetchPsts = async () => {
+//   const res = await fetch("https://jsonplaceholder.typicode.com/posts");
+//   return res.json();
+// };
+
+//App is start from hare--------------------------------------->>>>>>
 function App() {
+  // const fetchPromis = fetchPsts();
+  // const friendsPromise = fetchFrinds();
+
   function handleClick() {
     alert("I am clicked");
   }
@@ -17,6 +40,16 @@ function App() {
 
   return (
     <>
+      <Players></Players>
+      {/* <Suspense fallback={<h1>Do not power off your phone.......</h1>}>
+        <Pst fetchPromise={fetchPromis}></Pst>
+      </Suspense> */}
+      {/* <Suspense fallback={<h3>Loading......</h3>}>
+        <Friends friendsPromise={friendsPromise}></Friends>
+      </Suspense> */}
+      {/* <Suspense fallback={<h3>loading for msg.....</h3>}>
+        <Users fetchUsers={fetchUsers} />
+      </Suspense> */}
       <Batsman />
       <Counter />
 
